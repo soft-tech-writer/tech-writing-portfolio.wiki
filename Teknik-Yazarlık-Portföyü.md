@@ -15,4 +15,4 @@ Bu wiki, yazılım ve bilişim alanında ürettiğim teknik içerikleri belgelem
 📌 İçeriklerin geliştirilmesi devam edecektir. Her sayfa Markdown dili ile hazırlanmıştır.
 
 LinkedIn: https://www.linkedin.com/in/kubrae/overlay/about-this-profile/ 
-İletişim: [kerturk91@gmail.com]
+İletişim: [kerturk91@gmail.com](mailto:kerturk91@gmail.com)
