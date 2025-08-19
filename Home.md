@@ -1,6 +1,8 @@
 # 🌐 Welcome to Kübra Ertürk’s Wiki  
 
 ---
+***Sayfa güncellemesi devam etmektedir, sayfadaki linkler hazır olduğunda aktif olacaktır.***
+
 
 ## 📖 Contents | İçindekiler
 
